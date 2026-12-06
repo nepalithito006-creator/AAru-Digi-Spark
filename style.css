@@ -165,3 +165,10 @@ form .btn{border:0;cursor:pointer;justify-self:start;font:700 1.05rem var(--body
   .spark .ray{animation:none;transform:none}
   .btn,.item,.tile{transition:none}
 }
+
+/* ---------- hero background video ---------- */
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.4;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.hero-video{display:none}}
+
+/* ---------- contact logo ---------- */
+.contact-logo{display:block;width:120px;max-width:100%;height:auto;margin:0 0 1rem;border-radius:8px}
