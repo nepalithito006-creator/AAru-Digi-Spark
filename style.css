@@ -371,3 +371,68 @@ body:has(header.top) :focus-visible{outline:3px solid #df765d;outline-offset:3px
  body:has(header.top) .work-grid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){body:has(header.top) *{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Analytics page legacy markup — brought into the Aaru editorial system */
+body:has(.orb-field){margin:0;background:#f7f1e7;color:#211a2b;font-family:"DM Sans",Arial,sans-serif;line-height:1.7}
+body:has(.orb-field) #main-header{position:sticky;top:0;z-index:50;background:rgba(247,241,231,.94);backdrop-filter:blur(16px);border-bottom:1px solid #e6ded2}
+body:has(.orb-field) .navbar{width:min(1160px,calc(100% - 56px));min-height:78px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+body:has(.orb-field) .brand{display:flex;align-items:center;gap:10px;color:#211a2b;text-decoration:none;font-weight:800}
+body:has(.orb-field) .brand img{width:38px;height:38px;object-fit:contain;border-radius:9px}
+body:has(.orb-field) .brand-word{font:800 15px "Manrope","DM Sans",sans-serif;letter-spacing:-.05em}
+body:has(.orb-field) .accent{color:#df765d}
+body:has(.orb-field) #nav-links ul{display:flex;gap:23px;align-items:center;list-style:none;margin:0;padding:0}
+body:has(.orb-field) #nav-links a{font-size:12px;font-weight:700;color:#756c78;text-decoration:none}
+body:has(.orb-field) #nav-links a:hover{color:#df765d}
+body:has(.orb-field) .nav-cta{padding:11px 17px;border-radius:6px;background:#38234d;color:#fff!important}
+body:has(.orb-field) .menu-toggle{display:none;border:1px solid #e6ded2;background:#fffdf8;border-radius:6px;padding:8px 12px;color:#38234d}
+body:has(.orb-field) .page-hero{padding:72px 0;background:radial-gradient(ellipse at 85% 30%,rgba(214,169,78,.2),transparent 35%),linear-gradient(115deg,#eee5d8,#f7f1e7 70%);color:#211a2b}
+body:has(.orb-field) .page-hero-grid{width:min(1160px,calc(100% - 56px));margin:auto;display:grid;grid-template-columns:1fr .35fr;align-items:center;gap:30px}
+body:has(.orb-field) .eyebrow{display:inline-block;padding:6px 11px;border-radius:4px;background:#f1e4d1;color:#df765d;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+body:has(.orb-field) .page-hero h1{font:700 clamp(38px,5vw,62px)/1.04 "Manrope","DM Sans",sans-serif;letter-spacing:-.06em;margin:16px 0}
+body:has(.orb-field) .page-hero p{max-width:620px;color:#756c78}
+body:has(.orb-field) .page-hero-art{width:125px;height:125px;display:grid;place-items:center;border:1px solid #dfcdb9;border-radius:50%;background:#fffdf8;justify-self:center}
+body:has(.orb-field) .page-hero-art svg{width:72px;stroke:#df765d}
+body:has(.orb-field) .block{padding:68px 0}
+body:has(.orb-field) .block.section-alt{background:#f0e8dc}
+body:has(.orb-field) .block.tight{padding-top:0}
+body:has(.orb-field) .block-head{max-width:750px;margin-bottom:28px}
+body:has(.orb-field) .block h2{font:700 clamp(27px,3.3vw,42px)/1.12 "Manrope","DM Sans",sans-serif;letter-spacing:-.05em;margin:0 0 15px}
+body:has(.orb-field) .block h3{font:700 18px/1.25 "Manrope","DM Sans",sans-serif}
+body:has(.orb-field) .intro-text,body:has(.orb-field) .block p{color:#756c78}
+body:has(.orb-field) .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+body:has(.orb-field) .step,body:has(.orb-field) .faq-item{padding:24px;background:#fffdf8;border:1px solid #e6ded2;border-radius:8px}
+body:has(.orb-field) .step h3,body:has(.orb-field) .faq-item h3{margin-bottom:10px}
+body:has(.orb-field) .two-col{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+body:has(.orb-field) .check-list{list-style:none;padding:0;display:grid;gap:12px}
+body:has(.orb-field) .check-list li{padding-left:27px;position:relative;color:#756c78}
+body:has(.orb-field) .check-list li:before{content:"✓";position:absolute;left:0;color:#df765d;font-weight:800}
+body:has(.orb-field) .faq-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+body:has(.orb-field) .cta-banner{padding:36px;border-radius:9px;background:#38234d;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+body:has(.orb-field) .cta-banner h2{margin:0;color:#fff}
+body:has(.orb-field) .cta-banner .btn{display:inline-flex;padding:12px 18px;border-radius:6px;font-size:12px;font-weight:800;text-decoration:none}
+body:has(.orb-field) .btn-primary{background:#f7f1e7;color:#38234d}
+body:has(.orb-field) .btn-whatsapp{background:#e6b65a;color:#211a2b}
+body:has(.orb-field) footer{padding:25px 0;background:#211a2b;color:#c5b9c8}
+body:has(.orb-field) .foot-inner{width:min(1160px,calc(100% - 56px));margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}
+body:has(.orb-field) .foot-inner p{font-size:11px}
+body:has(.orb-field) .foot-links{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+body:has(.orb-field) .foot-links a{font-size:11px;color:#e9e0e9;text-decoration:none}
+body:has(.orb-field) .orb-field{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16}
+body:has(.orb-field) .orb{position:absolute;border:1px solid #d6a94e;border-radius:50%;filter:blur(1px)}
+body:has(.orb-field) .orb-1{width:420px;height:420px;right:-150px;top:15%}
+body:has(.orb-field) .orb-2{width:300px;height:300px;left:-130px;bottom:4%}
+body:has(.orb-field) .orb-3{width:180px;height:180px;left:48%;top:48%}
+@media(max-width:760px){
+ body:has(.orb-field) .navbar{width:calc(100% - 36px);flex-wrap:wrap;padding:12px 0}
+ body:has(.orb-field) .menu-toggle{display:block}
+ body:has(.orb-field) #nav-links{display:none;width:100%}
+ body:has(.orb-field) #nav-links.open{display:block}
+ body:has(.orb-field) #nav-links ul{display:grid;grid-template-columns:1fr 1fr;gap:0}
+ body:has(.orb-field) #nav-links li{padding:9px 0}
+ body:has(.orb-field) .page-hero-grid{width:calc(100% - 36px);grid-template-columns:1fr}
+ body:has(.orb-field) .page-hero-art{display:none}
+ body:has(.orb-field) .timeline,body:has(.orb-field) .faq-list,body:has(.orb-field) .two-col{grid-template-columns:1fr}
+ body:has(.orb-field) .block{padding:52px 0}
+ body:has(.orb-field) .foot-inner{width:calc(100% - 36px);display:grid}
+}
