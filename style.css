@@ -831,3 +831,19 @@ body .brand-name{
   -webkit-text-transform:uppercase!important;
   letter-spacing:-.04em!important;
 }
+
+
+/* FINAL HOMEPAGE WORDMARK OVERRIDE — beats the older body.home lowercase rule */
+body.home .home-brand .brand-name,
+body.home .footer-brand .brand-name,
+body.home .brand-name{
+  text-transform:uppercase!important;
+  color:#f2ecdf!important;
+  letter-spacing:-.035em!important;
+}
+body.home .home-brand .brand-name b,
+body.home .footer-brand .brand-name b,
+body.home .brand-name b{
+  text-transform:uppercase!important;
+  color:#d8b76a!important;
+}
