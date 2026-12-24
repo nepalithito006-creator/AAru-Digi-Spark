@@ -800,3 +800,19 @@ body.branding-page{background:#101011!important;color:#f2ecdf!important}
 @media(prefers-reduced-motion:reduce){
   body:has(.orb-field) *,body.branding-page *{animation:none!important;transition:none!important}
 }
+
+
+/* FIX: skills/capabilities pills were retaining pale text on cream backgrounds. */
+body.subpage .subtags li,
+body.subpage .subcard .subtags li{
+  background:#24211b!important;
+  color:#f3eee2!important;
+  border:1px solid #80683d!important;
+  -webkit-text-fill-color:#f3eee2!important;
+  opacity:1!important;
+  box-shadow:inset 0 0 0 1px rgba(216,183,106,.08)!important;
+}
+body.subpage .subtags li::before,
+body.subpage .subcard .subtags li::before{
+  color:#d8b76a!important;
+}
