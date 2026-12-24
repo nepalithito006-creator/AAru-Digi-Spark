@@ -472,3 +472,186 @@ body:has(.orb-field) .orb-3{width:180px;height:180px;left:48%;top:48%}
 .subfooter{border-top:1px solid #ded5c9;padding:28px;text-align:center;color:#716674;font-size:12px}
 .subfooter a{font-weight:700;color:#33233b}
 @media(max-width:760px){.sublinks{display:none}.subnav{padding:18px 20px}.submain{padding:20px 20px 60px}.subsplit{grid-template-columns:1fr;gap:25px;padding:42px 0}.subgrid{grid-template-columns:1fr}.substeps{grid-template-columns:1fr}.subcta{align-items:flex-start;flex-direction:column}.subhero{padding:40px 0}}
+
+
+/* =========================================================
+   AARU DIGI SPARK — DARK LUXURY / BLACK & CHAMPAGNE GOLD
+   Shared theme override for every page
+   ========================================================= */
+:root{
+  --plum:#0b0b0c;--plum2:#171717;--lilac:#111112;--spark:#d8b76a;
+  --pink:#d8b76a;--violet:#9b7b3e;--muted:#b7b0a2;--white:#191919;
+  --cream:#111112;--paper:#191919;--ink:#f3eee2;--gold:#d8b76a;
+  --line:#39352c;--coral:#d8b76a;
+  color-scheme:dark;
+}
+html{background:#0b0b0c}
+body{background:#101011;color:#f1ecdf}
+a{color:inherit}
+:focus-visible{outline:2px solid #e4c77d;outline-offset:4px}
+::selection{background:#d8b76a;color:#111}
+
+/* Shared navigation */
+.top,.top.solid,body:has(header.top) .top.solid{
+  position:sticky!important;top:0;z-index:50;background:rgba(12,12,13,.94)!important;
+  color:#f3eee2!important;border-bottom:1px solid #393329!important;
+  backdrop-filter:blur(18px);padding:0!important
+}
+.top nav{min-height:78px}
+.top ul{background:#191817!important;border:1px solid #403827!important}
+.top ul a{color:#d6cfbf!important}
+.top ul a:hover,.top ul a[aria-current=page]{background:#30291c!important;color:#e4c77d!important}
+.logo,.top .logo,footer .logo{color:#f4eedf!important}
+.logo i,.top .logo i{background:none!important;color:#d8b76a!important}
+.btn,.top .btn,.home-button,.subnav-cta,.subbtn{
+  background:#d8b76a!important;color:#111!important;border:1px solid #d8b76a!important;
+  border-radius:5px!important;box-shadow:0 5px 18px rgba(216,183,106,.12)!important;
+  transition:transform .25s,background .25s,box-shadow .25s!important
+}
+.btn:hover,.home-button:hover,.subnav-cta:hover,.subbtn:hover{
+  background:#f0d58f!important;transform:translateY(-3px)!important;
+  box-shadow:0 9px 24px rgba(216,183,106,.2)!important
+}
+.btn.alt{background:transparent!important;color:#e8d8ad!important;border-color:#8b7547!important}
+.btn.alt:hover{background:#211d15!important}
+
+/* Home page — black luxury hero and sections */
+body.home{background:#0d0d0e!important;color:#f2ecdf!important}
+body.home .home-header{background:rgba(12,12,13,.92)!important;border-color:#393329!important}
+body.home .brand-mark{background:#d8b76a!important;color:#111!important}
+body.home .brand-mark span{color:#111!important}
+body.home .brand-name{color:#f2ecdf!important}
+body.home .brand-name b{color:#d8b76a!important}
+body.home .home-nav a{color:#c8c0b1!important}
+body.home .home-nav a:hover,body.home .home-nav a.active{color:#e4c77d!important}
+body.home .home-hero{
+  background:radial-gradient(ellipse at 78% 38%,rgba(216,183,106,.16),transparent 36%),
+  linear-gradient(120deg,#0b0b0c 0%,#151412 58%,#201b12 100%)!important;color:#f5efe2!important
+}
+body.home .home-hero:before{opacity:.22;background-image:radial-gradient(rgba(216,183,106,.28) .7px,transparent .7px)!important}
+body.home .hero-copy .eyebrow,body.home .eyebrow{color:#d8b76a!important}
+body.home .hero-copy h1,body.home h1,body.home h2,body.home h3{color:#f5efe2!important}
+body.home .hero-copy h1 em,body.home .section-heading h2 em,body.home .process-intro h2 em,body.home .cta-inner h2 em{color:#d8b76a!important}
+body.home .hero-intro,body.home .section-intro,body.home .hero-note{color:#b9b1a2!important}
+body.home .home-button{background:#d8b76a!important;color:#111!important}
+body.home .text-link{color:#e5d5ad!important;border-color:#75613c!important}
+body.home .hero-bottom{color:#9f9788!important}
+body.home .hero-bottom-line{background:#514735!important}
+body.home .art-halo{background:radial-gradient(circle,rgba(216,183,106,.22),rgba(216,183,106,.08) 55%,transparent 70%)!important}
+body.home .art-frame{border-color:#26221a!important;box-shadow:18px 22px 0 rgba(216,183,106,.12)!important}
+body.home .art-sticker{background:#1b1a17!important;color:#f1e7d0!important;border-color:#51452f!important}
+body.home .art-sticker span,body.home .art-sticker strong{color:#d8b76a!important}
+body.home .art-sticker small{color:#b9b1a2!important}
+body.home .art-orbit{border-color:rgba(216,183,106,.42)!important}
+body.home .hero-spark{color:#e4c77d!important}
+body.home .section-space{background:#101011!important}
+body.home .home-services,body.home .home-process{background:#101011!important}
+body.home .service-card,body.home .work-card,body.home .process-card,body.home .home-contact-card{
+  background:linear-gradient(145deg,#1b1a17,#141414)!important;color:#f3ecde!important;
+  border:1px solid #403827!important;box-shadow:0 12px 32px rgba(0,0,0,.2)!important;
+  transition:transform .3s,border-color .3s,box-shadow .3s!important
+}
+body.home .service-card:hover,body.home .work-card:hover,body.home .process-card:hover{
+  transform:translateY(-7px)!important;border-color:#c8a65d!important;
+  box-shadow:0 18px 40px rgba(0,0,0,.38),0 0 0 1px rgba(216,183,106,.12)!important
+}
+body.home .service-card h3,body.home .work-card h3,body.home .process-card h3{color:#f3ecde!important}
+body.home .service-card p,body.home .work-card p,body.home .process-card p{color:#b9b1a2!important}
+body.home .service-number,body.home .service-icon,body.home .card-link,body.home .work-card small{color:#d8b76a!important}
+body.home .home-work,body.home .work-section{background:#171614!important;color:#f3ecde!important}
+body.home .work-section .section-intro,body.home .home-work .section-intro{color:#b9b1a2!important}
+body.home .work-grid img,body.home .work-card img{filter:saturate(.82) contrast(1.04)}
+body.home .process-section{background:#0d0d0e!important}
+body.home .process-step,body.home .process-card{border-color:#403827!important}
+body.home .process-step-number{background:#d8b76a!important;color:#111!important}
+body.home .home-cta,body.home .cta-inner,body.home .contact-cta{
+  background:linear-gradient(115deg,#211c12,#151412)!important;border:1px solid #6b5732!important;color:#f4eedf!important
+}
+body.home .home-cta h2,body.home .cta-inner h2{color:#f4eedf!important}
+body.home .home-cta p,body.home .cta-inner p{color:#c3bba9!important}
+body.home .home-footer,body.home footer{background:#080809!important;color:#b9b1a2!important;border-top:1px solid #393329!important}
+body.home footer a{color:#d9c99f!important}
+body.home .footer-bottom{border-color:#393329!important}
+
+/* Shared inner pages using .subpage markup */
+body.subpage{background:#0e0e0f!important;color:#f2ecdf!important}
+.subnav{max-width:1160px;background:#0e0e0f!important;color:#f2ecdf!important;border-bottom:1px solid #393329!important}
+.subbrand{color:#f2ecdf!important}.subbrand span{color:#d8b76a!important}
+.sublinks a{color:#c5bdad!important}.sublinks a:hover{color:#e4c77d!important}
+.submain{color:#f2ecdf!important}
+.subhero{border-color:#403827!important}
+.subhero h1,.subsplit h2,.subsection h2,.subcard h3{color:#f3ecdf!important}
+.subhero p,.subcopy,.subcard p,.substeps p{color:#b9b1a2!important}
+.sub-kicker,.subcard .num{color:#d8b76a!important}
+.subcard,.subpanel{background:#191817!important;border:1px solid #403827!important;color:#f3ecdf!important}
+.subpanel.dark{background:#211d15!important;border-color:#80683d!important}
+.subpanel.dark p{color:#c8c0b1!important}
+.subcta{background:linear-gradient(120deg,#211d15,#171614)!important;border:1px solid #705b34!important}
+.subcta h2{color:#f3ecdf!important}.subcta p{color:#c4bba9!important}
+.subform label{color:#e8dfcd!important}
+.subform input,.subform textarea,.subform select{
+  background:#171716!important;color:#f3ecdf!important;border:1px solid #514735!important
+}
+.subform input::placeholder,.subform textarea::placeholder{color:#928a7b!important}
+.subfooter{background:#080809!important;border-color:#393329!important;color:#a9a08f!important}
+.subfooter a{color:#d8b76a!important}
+
+/* Legacy shared pages and portfolio */
+body:has(.portfolio-main){
+  --pf-paper:#101011!important;--pf-ink:#f2ecdf!important;--pf-muted:#b9b1a2!important;
+  --pf-line:#403827!important;--pf-rust:#d8b76a!important;--pf-plum:#191817!important;--pf-gold:#d8b76a!important;
+  background:#101011!important;color:#f2ecdf!important
+}
+body:has(.portfolio-main) .portfolio-hero{background:radial-gradient(ellipse at 85% 20%,rgba(216,183,106,.14),transparent 40%),#111!important;border-color:#403827!important}
+body:has(.portfolio-main) .portfolio-hero h1,body:has(.portfolio-main) .work-top h2,body:has(.portfolio-main) .project-info h3{color:#f2ecdf!important}
+body:has(.portfolio-main) .portfolio-hero .intro,body:has(.portfolio-main) .work-top p,body:has(.portfolio-main) .project-info p{color:#b9b1a2!important}
+body:has(.portfolio-main) .project-visual{background:#211d15!important}
+body:has(.portfolio-main) .project-label{background:#d8b76a!important;color:#111!important}
+body:has(.portfolio-main) .project-arrow{border-color:#625438!important;color:#e3cf9d!important}
+body:has(.portfolio-main) .concept-note{background:#191817!important;border-color:#403827!important}
+body:has(.portfolio-main) .concept-note strong{color:#f2ecdf!important}
+body:has(.portfolio-main) .concept-note p{color:#b9b1a2!important}
+body:has(.portfolio-main) .portfolio-cta-inner{background:#211d15!important;border:1px solid #705b34!important}
+body:has(.portfolio-main) .portfolio-cta-copy h2{color:#f2ecdf!important}
+body:has(.portfolio-main) .portfolio-cta-inner .btn{background:#d8b76a!important;color:#111!important}
+
+/* Pages using .top / .page-hero, including service detail pages */
+body:has(header.top) .page-hero{
+  background:radial-gradient(ellipse at 85% 24%,rgba(216,183,106,.18),transparent 38%),linear-gradient(120deg,#111,#171512)!important;
+  color:#f2ecdf!important;border-bottom:1px solid #403827!important
+}
+body:has(header.top) .page-hero:before{background:radial-gradient(ellipse at 85% 20%,rgba(216,183,106,.14),transparent 48%),radial-gradient(ellipse at 15% 100%,rgba(216,183,106,.08),transparent 45%)!important}
+body:has(header.top) .page-hero h1,body:has(header.top) h1,body:has(header.top) h2,body:has(header.top) h3{color:#f2ecdf!important}
+body:has(header.top) .page-hero p,body:has(header.top) p{color:#b9b1a2}
+body:has(header.top) section{background:transparent}
+body:has(header.top) .card,body:has(header.top) .item,body:has(header.top) .steps li,body:has(header.top) .proj{
+  background:#191817!important;border-color:#403827!important;color:#f2ecdf!important
+}
+body:has(header.top) .card p,body:has(header.top) .item p,body:has(header.top) .steps p,body:has(header.top) .proj p{color:#b9b1a2!important}
+body:has(header.top) .cta,body:has(header.top) .cta-banner{background:linear-gradient(120deg,#211d15,#171614)!important;border:1px solid #705b34!important;color:#f2ecdf!important}
+body:has(header.top) footer{background:#080809!important;color:#b9b1a2!important;border-top:1px solid #393329!important}
+body:has(header.top) footer a{color:#d8b76a!important}
+body:has(.orb-field){background:#101011!important;color:#f2ecdf!important}
+body:has(.orb-field) .block.section-alt{background:#171614!important}
+body:has(.orb-field) .step,body:has(.orb-field) .faq-item{background:#191817!important;border-color:#403827!important;color:#f2ecdf!important}
+body:has(.orb-field) .step h3,body:has(.orb-field) .faq-item h3{color:#f2ecdf!important}
+body:has(.orb-field) .cta-banner{background:#211d15!important;border:1px solid #705b34!important}
+body:has(.orb-field) .orb{border-color:#d8b76a!important}
+
+/* Motion polish — subtle, performant and accessible */
+@keyframes goldRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes goldGlow{0%,100%{box-shadow:0 0 0 rgba(216,183,106,0)}50%{box-shadow:0 0 28px rgba(216,183,106,.12)}}
+body.home .hero-copy,body.home .hero-art{animation:goldRise .85s ease both}
+body.home .hero-art{animation-delay:.12s}
+body.home .service-card,body.home .work-card{animation:goldRise .7s ease both}
+.subhero,body:has(header.top) .page-hero{animation:goldRise .7s ease both}
+.subcard,.card,.project{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.subcard:hover,.card:hover{transform:translateY(-5px);border-color:#b99750!important;box-shadow:0 15px 35px rgba(0,0,0,.28)!important}
+@media(max-width:860px){
+  body.home .hero-layout{grid-template-columns:1fr!important}
+  body.home .hero-art{min-height:340px}
+  .subnav{padding:18px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
