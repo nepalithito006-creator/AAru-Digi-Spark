@@ -820,3 +820,14 @@ body.subpage .subcard .subtags li::before{
 
 /* Brand wordmark capitalization */
 .brand,.subbrand{ text-transform:uppercase!important; }
+
+
+/* Force the header and footer wordmark to display in full capitals. */
+.brand-name,
+.home-brand .brand-name,
+.footer-brand .brand-name,
+body .brand-name{
+  text-transform:uppercase!important;
+  -webkit-text-transform:uppercase!important;
+  letter-spacing:-.04em!important;
+}
