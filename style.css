@@ -678,3 +678,37 @@ body:has(.shell) .detail-panel p,body:has(.shell) .mini p{color:#b9b1a2!importan
 body:has(.shell) .footer{background:#080809!important;border-color:#393329!important;color:#b9b1a2!important}
 body:has(.shell) .footer a{color:#d8b76a!important}
 body:has(.shell) .menu-btn{background:#191817!important;color:#e4c77d!important;border-color:#514735!important}
+
+
+/* Readability fix: included/features sections across the dark theme */
+body:has(.orb-field) main,
+body:has(.orb-field) .block,
+body:has(.orb-field) .block.section-alt{background:#101011!important;color:#f2ecdf!important}
+body:has(.orb-field) .block-head h2,
+body:has(.orb-field) .block h2,
+body:has(.orb-field) .block h3,
+body:has(.orb-field) .two-col h3{color:#f2ecdf!important}
+body:has(.orb-field) .block-head p,
+body:has(.orb-field) .block p,
+body:has(.orb-field) .timeline p,
+body:has(.orb-field) .two-col p{color:#b9b1a2!important}
+body:has(.orb-field) .timeline .step,
+body:has(.orb-field) .step,
+body:has(.orb-field) .faq-item{
+  background:#1b1a17!important;color:#f2ecdf!important;
+  border:1px solid #403827!important;border-radius:10px!important;
+  box-shadow:0 12px 28px rgba(0,0,0,.2)!important
+}
+body:has(.orb-field) .timeline .step h3,
+body:has(.orb-field) .step h3,
+body:has(.orb-field) .faq-item h3{color:#e8d5a5!important}
+body:has(.orb-field) .timeline .step p,
+body:has(.orb-field) .step p,
+body:has(.orb-field) .faq-item p{color:#c4bdaf!important}
+body:has(.orb-field) .check-list li{color:#d7d0c2!important;border-color:#403827!important}
+body:has(.orb-field) .check-list li:before{color:#d8b76a!important}
+.subpanel .subtags li{
+  background:#211f1b!important;color:#eee6d6!important;
+  border-color:#655333!important
+}
+.subpanel .subtags li:before{color:#d8b76a!important}
