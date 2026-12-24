@@ -712,3 +712,91 @@ body:has(.orb-field) .check-list li:before{color:#d8b76a!important}
   border-color:#655333!important
 }
 .subpanel .subtags li:before{color:#d8b76a!important}
+
+
+/* FINAL CONTRAST PATCH — shared dark/gold treatment for feature and included sections */
+body:has(.orb-field) .block.section-alt{background:#151412!important}
+body:has(.orb-field) .block-head h2,
+body:has(.orb-field) .block h2,
+body:has(.orb-field) .block h3,
+body:has(.orb-field) .two-col h3{color:#e4c77d!important}
+body:has(.orb-field) .block-head p,
+body:has(.orb-field) .block p,
+body:has(.orb-field) .two-col p{color:#c4bdaf!important}
+body:has(.orb-field) .timeline,
+body:has(.orb-field) .timeline .step,
+body:has(.orb-field) .step,
+body:has(.orb-field) .faq-item,
+body:has(.orb-field) .feature-card,
+body:has(.orb-field) .included-card,
+body:has(.orb-field) .include-card,
+body:has(.orb-field) .included-item,
+body:has(.orb-field) .feature-item,
+body:has(.orb-field) .benefit-card{
+  background:#1b1a17!important;color:#f2ecdf!important;
+  border:1px solid #514735!important;border-radius:12px!important;
+  box-shadow:0 12px 28px rgba(0,0,0,.22)!important
+}
+body:has(.orb-field) .timeline .step h3,
+body:has(.orb-field) .step h3,
+body:has(.orb-field) .faq-item h3,
+body:has(.orb-field) .feature-card h3,
+body:has(.orb-field) .included-card h3,
+body:has(.orb-field) .include-card h3,
+body:has(.orb-field) .included-item h3,
+body:has(.orb-field) .feature-item h3,
+body:has(.orb-field) .benefit-card h3{color:#e8d5a5!important}
+body:has(.orb-field) .timeline .step p,
+body:has(.orb-field) .step p,
+body:has(.orb-field) .faq-item p,
+body:has(.orb-field) .feature-card p,
+body:has(.orb-field) .included-card p,
+body:has(.orb-field) .include-card p,
+body:has(.orb-field) .included-item p,
+body:has(.orb-field) .feature-item p,
+body:has(.orb-field) .benefit-card p{color:#c4bdaf!important}
+body:has(.orb-field) .tags li,
+body:has(.orb-field) .subtags li,
+body:has(.orb-field) .included-tags li{
+  background:#211f1b!important;color:#eee6d6!important;
+  border:1px solid #80683d!important
+}
+body:has(.orb-field) .check-list li{color:#d7d0c2!important;border-color:#514735!important}
+body:has(.orb-field) .check-list li:before{color:#d8b76a!important}
+
+/* Branding page had inline cream cards; bring them into the selected dark theme. */
+body.branding-page{background:#101011!important;color:#f2ecdf!important}
+.branding-page .brand-hero{border-color:#403827!important}
+.branding-page .brand-hero h1,
+.branding-page .brand-intro h2,
+.branding-page .brand-offers h2,
+.branding-page .brand-audience h2,
+.branding-page .brand-process h2,
+.branding-page .brand-final h2{color:#f2ecdf!important}
+.branding-page .brand-hero p,
+.branding-page .brand-intro>p,
+.branding-page .brand-offer-grid article p,
+.branding-page .brand-audience p,
+.branding-page .brand-process p,
+.branding-page .brand-final p{color:#c4bdaf!important}
+.branding-page .brand-offers{border-color:#403827!important}
+.branding-page .brand-offer-grid article,
+.branding-page .brand-checklist{
+  background:#1b1a17!important;color:#f2ecdf!important;
+  border:1px solid #514735!important;box-shadow:0 12px 28px rgba(0,0,0,.2)!important
+}
+.branding-page .brand-offer-grid article h3,
+.branding-page .brand-checklist h3{color:#e8d5a5!important}
+.branding-page .brand-offer-grid article>b,
+.branding-page .brand-icon{color:#d8b76a!important}
+.branding-page .brand-checklist li{color:#d7d0c2!important}
+.branding-page .brand-audience-panel,
+.branding-page .brand-art{background:#191817!important;border:1px solid #514735!important}
+.branding-page .brand-final{
+  background:linear-gradient(120deg,#211d15,#171614)!important;
+  border:1px solid #705b34!important
+}
+.branding-page .brand-final p{color:#d0c7b6!important}
+@media(prefers-reduced-motion:reduce){
+  body:has(.orb-field) *,body.branding-page *{animation:none!important;transition:none!important}
+}
