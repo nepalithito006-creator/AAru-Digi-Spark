@@ -1,4 +1,4 @@
-/* Aaru Digi Spark — shared navigation and motion enhancements */
+/* AARU DIGI SPARK — shared navigation and motion enhancements */
 (() => {
   const menu = document.getElementById('menu') || document.getElementById('menu-toggle');
   const links = document.getElementById('links') || document.getElementById('nav-links');
