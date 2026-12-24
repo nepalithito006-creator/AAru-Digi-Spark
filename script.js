@@ -1,7 +1,8 @@
-/* Aaru Digi Spark shared progressive enhancements */
+/* Aaru Digi Spark — shared navigation and motion enhancements */
 (() => {
   const menu = document.getElementById('menu') || document.getElementById('menu-toggle');
   const links = document.getElementById('links') || document.getElementById('nav-links');
+
   if (menu && links) {
     menu.addEventListener('click', () => {
       const open = links.classList.toggle('open');
@@ -13,30 +14,35 @@
     }));
   }
 
-  if ('IntersectionObserver' in window) {
+  // Add gentle scroll-in motion to meaningful page sections and cards.
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    const targets = document.querySelectorAll(
+      'main section, .service-card, .work-card, .project, .subcard, .substeps article, .card, .tile, .step, .faq-item'
+    );
+    targets.forEach((element, index) => {
+      element.classList.add('scroll-reveal');
+      element.style.setProperty('--reveal-delay', (index % 4) * 70 + 'ms');
+    });
+
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('in');
+          entry.target.classList.add('is-visible');
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
-    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+
+    document.querySelectorAll('.scroll-reveal').forEach(element => observer.observe(element));
   }
 
-  const canvas = document.getElementById('spice-fx');
-  if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const context = canvas.getContext('2d');
-    if (context) {
-      const resize = () => {
-        const ratio = Math.min(window.devicePixelRatio || 1, 2);
-        canvas.width = Math.round(window.innerWidth * ratio);
-        canvas.height = Math.round(window.innerHeight * ratio);
-        context.setTransform(ratio, 0, 0, ratio, 0, 0);
-      };
-      resize();
-      window.addEventListener('resize', resize, { passive: true });
+  // Keep the active navigation link visually clear on all pages.
+  const currentFile = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  document.querySelectorAll('nav a[href], .sublinks a[href]').forEach(link => {
+    const target = (link.getAttribute('href') || '').split('#')[0].toLowerCase();
+    if (target && target === currentFile) {
+      link.setAttribute('aria-current', 'page');
     }
-  }
+  });
 })();
