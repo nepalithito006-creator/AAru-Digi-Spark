@@ -660,3 +660,21 @@ body.home .service-card,body.home .work-card{animation:goldRise .7s ease both}
 .scroll-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
 .scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.scroll-reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Campaigns page — align its standalone layout with the shared black/gold system */
+body:has(.shell){background:#101011!important;color:#f2ecdf!important}
+body:has(.shell) .shell{background:#101011!important;color:#f2ecdf!important}
+body:has(.shell) .nav-wrap{background:rgba(12,12,13,.95)!important;border-color:#403827!important}
+body:has(.shell) .brand{color:#f2ecdf!important}
+body:has(.shell) .brand-mark{background:#d8b76a!important;color:#111!important;box-shadow:0 8px 24px rgba(216,183,106,.18)!important}
+body:has(.shell) .navlinks a{color:#c8c0b1!important}
+body:has(.shell) .navlinks a:hover,body:has(.shell) .navlinks a.active{color:#e4c77d!important}
+body:has(.shell) .page-intro{background:radial-gradient(ellipse at 80% 20%,rgba(216,183,106,.16),transparent 40%),#111!important;color:#f2ecdf!important}
+body:has(.shell) .page-intro h1,body:has(.shell) .page-intro h2,body:has(.shell) .page-body h2,body:has(.shell) .page-body h3{color:#f2ecdf!important}
+body:has(.shell) .page-intro p,body:has(.shell) .page-body p{color:#b9b1a2!important}
+body:has(.shell) .section-kicker,body:has(.shell) .gradient-text{color:#d8b76a!important;background:none!important;-webkit-text-fill-color:#d8b76a!important}
+body:has(.shell) .detail-panel,body:has(.shell) .mini{background:#191817!important;border-color:#403827!important;color:#f2ecdf!important}
+body:has(.shell) .detail-panel p,body:has(.shell) .mini p{color:#b9b1a2!important}
+body:has(.shell) .footer{background:#080809!important;border-color:#393329!important;color:#b9b1a2!important}
+body:has(.shell) .footer a{color:#d8b76a!important}
+body:has(.shell) .menu-btn{background:#191817!important;color:#e4c77d!important;border-color:#514735!important}
