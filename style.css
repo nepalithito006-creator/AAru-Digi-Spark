@@ -847,3 +847,71 @@ body.home .brand-name b{
   text-transform:uppercase!important;
   color:#d8b76a!important;
 }
+
+ 
+/* =========================================================
+   AARU DIGI SPARK — warm animated cream atmosphere (all pages)
+   ========================================================= */
+:root{--ambient-cream:#f7f1e7;--ambient-ink:#211a2b;--ambient-coral:#df765d;--ambient-gold:#d6a94e}
+html{background:var(--ambient-cream)!important}
+body,body.home,body.subpage,body.branding-page,body:has(.shell),body:has(.orb-field){
+  background:var(--ambient-cream)!important;color:var(--ambient-ink)
+}
+body{position:relative;isolation:isolate}
+body:before{
+  content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 14% 18%,rgba(223,118,93,.16),transparent 34%),
+    radial-gradient(ellipse at 82% 24%,rgba(214,169,78,.20),transparent 32%),
+    radial-gradient(ellipse at 58% 84%,rgba(158,132,184,.13),transparent 38%),
+    radial-gradient(rgba(56,35,77,.12) .8px,transparent 1px);
+  background-size:auto,auto,auto,26px 26px;
+  animation:aaruAmbientDrift 24s ease-in-out infinite alternate;
+}
+@keyframes aaruAmbientDrift{
+  0%{transform:translate3d(-1.2%,-.7%,0) rotate(0deg);background-position:0 0,0 0,0 0,0 0}
+  100%{transform:translate3d(1.2%,.9%,0) rotate(1deg);background-position:5% 4%,-4% 5%,3% -4%,18px 12px}
+}
+/* Inner-page hero and navigation now use the same readable warm palette. */
+body.subpage .subnav,body.subpage .subhero,body.subpage .submain,
+body:has(.shell) .shell,body:has(.shell) .page-intro,body:has(.shell) main,
+body:has(.orb-field) main,body:has(.orb-field) .block,
+body.branding-page .brand-hero,body.branding-page .brand-offers{
+  background-color:rgba(255,253,248,.82)!important;color:var(--ambient-ink)!important;
+}
+body:has(.shell) .page-intro h1,body:has(.shell) .page-intro h2,
+body:has(.shell) .page-body h2,body:has(.shell) .page-body h3,
+body:has(.orb-field) .block h2,body:has(.orb-field) .block h3,
+body.branding-page h1,body.branding-page h2,body.branding-page h3,
+body.subpage .subhero h1,body.subpage .subsplit h2{color:var(--ambient-ink)!important}
+body:has(.shell) .page-intro p,body:has(.shell) .page-body p,
+body:has(.orb-field) .block p,body.branding-page p,
+body.subpage .subhero p,body.subpage .subcopy{color:#655b68!important}
+body:has(.shell) .detail-panel,body:has(.shell) .mini,
+body:has(.orb-field) .step,body:has(.orb-field) .faq-item,
+body:has(.orb-field) .feature-card,body:has(.orb-field) .included-card,
+body:has(.orb-field) .include-card,body:has(.orb-field) .included-item,
+body:has(.orb-field) .feature-item,body:has(.orb-field) .benefit-card,
+body.branding-page .brand-offer-grid article,body.branding-page .brand-checklist,
+body.subpage .subcard,body.subpage .subpanel{
+  background:rgba(255,253,248,.94)!important;color:var(--ambient-ink)!important;
+  border:1px solid #e6ded2!important;box-shadow:0 12px 32px rgba(56,35,77,.06)!important
+}
+body:has(.shell) .detail-panel p,body:has(.shell) .mini p,
+body:has(.orb-field) .step p,body:has(.orb-field) .faq-item p,
+body:has(.orb-field) .feature-card p,body:has(.orb-field) .included-card p,
+body:has(.orb-field) .include-card p,body:has(.orb-field) .included-item p,
+body:has(.orb-field) .feature-item p,body:has(.orb-field) .benefit-card p,
+body.branding-page .brand-offer-grid article p,body.branding-page .brand-checklist p,
+body.subpage .subcard p{color:#655b68!important}
+body:has(.shell) .page-intro .section-kicker,
+body:has(.orb-field) .section-kicker,
+body.branding-page .brand-icon{color:var(--ambient-coral)!important}
+body.subpage .subnav{backdrop-filter:blur(14px);border-bottom:1px solid #e6ded2}
+body.subpage .subbrand,body.subpage .sublinks a{color:var(--ambient-ink)!important}
+body.subpage .subbrand span{color:var(--ambient-coral)!important}
+body.subpage .subfooter{background:rgba(255,253,248,.9)!important;color:#655b68!important;border-top:1px solid #e6ded2}
+body:has(.shell) .footer{background:#fffdf8!important;color:#655b68!important;border-color:#e6ded2!important}
+body:has(.shell) .footer a{color:var(--ambient-coral)!important}
+body:has(.orb-field) .check-list li,body.branding-page .brand-checklist li{color:#514858!important;border-color:#e6ded2!important}
+@media(prefers-reduced-motion:reduce){body:before{animation:none!important}}
