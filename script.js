@@ -58,3 +58,23 @@
     }
   });
 })();
+
+/* Phone menu for inner pages */
+(() => {
+  const nav = document.querySelector('.subnav');
+  const list = nav && nav.querySelector('.sublinks');
+  if (!list) return;
+  const style = document.createElement('style');
+  style.textContent = '.subnav-toggle{display:none}@media(max-width:760px){.subnav{flex-wrap:wrap;gap:12px}.subnav-toggle{display:block;background:none;border:1px solid currentColor;border-radius:4px;padding:8px 12px;font-size:16px;color:var(--ambient-ink);cursor:pointer}.subnav .sublinks.open{display:flex;flex-direction:column;align-items:flex-start;gap:14px;order:3;width:100%;padding:12px 0}}';
+  document.head.appendChild(style);
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'subnav-toggle';
+  button.textContent = '☰';
+  button.setAttribute('aria-label', 'Toggle menu');
+  button.setAttribute('aria-expanded', 'false');
+  button.addEventListener('click', () => {
+    button.setAttribute('aria-expanded', String(list.classList.toggle('open')));
+  });
+  nav.appendChild(button);
+})();
