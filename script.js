@@ -17,14 +17,10 @@
   // Add gentle scroll-in motion to meaningful page sections and cards.
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!reduceMotion && 'IntersectionObserver' in window) {
+    // Never hide a page's main hero/heading. Only reveal smaller content cards.
     const targets = document.querySelectorAll(
-      'main section, .service-card, .work-card, .project, .subcard, .substeps article, .card, .tile, .step, .faq-item'
+      '.service-card, .work-card, .project, .subcard, .substeps article, .card, .tile, .step, .faq-item'
     );
-    targets.forEach((element, index) => {
-      element.classList.add('scroll-reveal');
-      element.style.setProperty('--reveal-delay', (index % 4) * 70 + 'ms');
-    });
-
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -32,9 +28,25 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    }, { threshold: 0.01, rootMargin: '120px 0px 120px 0px' });
 
-    document.querySelectorAll('.scroll-reveal').forEach(element => observer.observe(element));
+    targets.forEach((element, index) => {
+      element.style.setProperty('--reveal-delay', (index % 3) * 35 + 'ms');
+      const rect = element.getBoundingClientRect();
+      if (rect.top < window.innerHeight + 120) {
+        element.classList.add('is-visible');
+      } else {
+        element.classList.add('scroll-reveal');
+        observer.observe(element);
+      }
+    });
+
+    // Safety net: a slow or interrupted observer must never leave content hidden.
+    window.setTimeout(() => {
+      document.querySelectorAll('.scroll-reveal:not(.is-visible)').forEach(element => {
+        element.classList.add('is-visible');
+      });
+    }, 1800);
   }
 
   // Keep the active navigation link visually clear on all pages.
