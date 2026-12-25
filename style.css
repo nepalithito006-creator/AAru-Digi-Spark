@@ -958,3 +958,40 @@ body.home .service-card,body.home .work-card{
 @media(prefers-reduced-motion:reduce){
   body:before{animation:none!important}
 }
+
+
+/* DEFAULT SPEED PROFILE — lighter rendering on every page and device */
+html{scroll-behavior:auto!important}
+*,*::before,*::after{
+  animation-duration:.01ms!important;
+  animation-iteration-count:1!important;
+  transition-duration:.12s!important;
+  scroll-behavior:auto!important;
+}
+/* Remove expensive visual filters and deep shadows from large decorative layers. */
+body.home .art-frame,
+body.home .art-sticker,
+body.home .service-card,
+body.home .work-card,
+body.subpage .subcard,
+body.subpage .subpanel,
+body.branding-page .brand-offer-grid article,
+body.branding-page .brand-checklist{
+  filter:none!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+/* Keep the hero image crisp without a costly animated glow. */
+body.home .hero-art,
+body.home .art-halo,
+body.home .art-orbit,
+body.home .hero-spark{animation:none!important;filter:none!important}
+/* Reduce work for content that is well below the first screen. */
+body.home .home-services,
+body.home .home-work,
+body.home .home-process,
+body.home .home-cta,
+body.subpage .submain,
+body.branding-page .brand-offers,
+body.branding-page .brand-audience,
+body.branding-page .brand-process{content-visibility:auto;contain-intrinsic-size:auto 700px}
