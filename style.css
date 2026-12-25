@@ -915,3 +915,46 @@ body:has(.shell) .footer{background:#fffdf8!important;color:#655b68!important;bo
 body:has(.shell) .footer a{color:var(--ambient-coral)!important}
 body:has(.orb-field) .check-list li,body.branding-page .brand-checklist li{color:#514858!important;border-color:#e6ded2!important}
 @media(prefers-reduced-motion:reduce){body:before{animation:none!important}}
+
+
+/* =========================================================
+   PERFORMANCE PATCH — keep the warm look, reduce GPU workload
+   ========================================================= */
+/* Keep the background atmospheric but static: no oversized moving layer. */
+body:before{
+  position:fixed;inset:0;
+  background:
+    radial-gradient(ellipse at 14% 18%,rgba(223,118,93,.12),transparent 34%),
+    radial-gradient(ellipse at 82% 24%,rgba(214,169,78,.15),transparent 32%),
+    radial-gradient(ellipse at 58% 84%,rgba(158,132,184,.10),transparent 38%),
+    radial-gradient(rgba(56,35,77,.09) .7px,transparent 1px);
+  background-size:auto,auto,auto,30px 30px;
+  animation:none!important;
+  transform:none!important;
+}
+/* Avoid continuous transforms, blur and glow on multiple large elements. */
+body.home .art-halo,
+body.home .orbit-one,
+body.home .orbit-two,
+body.home .hero-spark,
+body.home .cta-spark,
+.hero::before,.spark,.strip div,
+body:has(.orb-field) .orb,
+body:has(.shell) .orb{
+  animation:none!important;
+}
+body.home .art-halo{opacity:.55}
+body.home .orbit-one,body.home .orbit-two{opacity:.35}
+body.home .hero-spark{opacity:.75}
+.home-header,.top ul,body:has(header.top) .top.solid,
+body:has(.orb-field) #main-header,body.subpage .subnav{
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+}
+/* Keep entrance/reveal effects, but avoid animating every card on load. */
+body.home .service-card,body.home .work-card{
+  animation:none!important;
+}
+@media(prefers-reduced-motion:reduce){
+  body:before{animation:none!important}
+}
